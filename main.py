@@ -1,7 +1,7 @@
 """Explain Your Job to Grandma in One Line: writes the line to /output/entry.txt."""
 from pathlib import Path
 
-LINE = "I'm a cloud engineer, Grandma: I rent other people's computers by the hour so nobody keeps a noisy one humming in the spare bedroom."
+LINE = "Grandma, I'm a cloud engineer: I rent other people's computers by the hour, so no one keeps a noisy one humming in the spare bedroom."
 
 def main():
     out = Path("/output")
